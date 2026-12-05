@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - name: Build the container
+        run: docker build -t webos-dovi-l5fix-build -f Containerfile .
+      - name: Native build, unit and integration tests
+        run: docker run --rm -v "$PWD":/src -w /src webos-dovi-l5fix-build sh -c 'make libdovi && make check'
