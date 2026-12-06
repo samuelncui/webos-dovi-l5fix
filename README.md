@@ -135,7 +135,9 @@ No media content is used or stored.
 
 ## License
 
-LGPL-2.1-or-later, see `LICENSE`. libdovi is MIT licensed. `cross/glibconfig-armel32.h` is a
+LGPL-2.1-or-later, see `LICENSE`. The plugin binary statically links libdovi (MIT), its Rust
+dependencies and the Rust standard library; their licenses are in `THIRD_PARTY_NOTICES.txt`, which
+`scripts/third-party-notices.sh` regenerates and every release includes. `cross/glibconfig-armel32.h` is a
 generated GLib header (LGPL-2.1-or-later). `tv/gst-overlay.sh` is derived from `tv/lghd.sh` of
 [webos-lghd](https://github.com/File48/webos-lghd) (LGPL-2.1-or-later).
 

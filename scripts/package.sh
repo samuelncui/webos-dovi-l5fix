@@ -13,7 +13,8 @@ DIST=$ROOT/build/dist
 rm -rf "$DIST/$NAME"
 mkdir -p "$DIST/$NAME"
 cp "$SO" "$ROOT/tv/install.sh" "$ROOT/tv/uninstall.sh" "$ROOT/tv/gst-overlay.sh" \
-	"$ROOT/tv/gst-overlay-boot" "$ROOT/tv/dovil5fix.conf" "$ROOT/README.md" "$ROOT/LICENSE" "$DIST/$NAME/"
+	"$ROOT/tv/gst-overlay-boot" "$ROOT/tv/dovil5fix.conf" "$ROOT/README.md" "$ROOT/LICENSE" \
+	"$ROOT/THIRD_PARTY_NOTICES.txt" "$DIST/$NAME/"
 chmod 755 "$DIST/$NAME"/*.sh "$DIST/$NAME/gst-overlay-boot"
 (cd "$DIST" && tar czf "$NAME.tar.gz" "$NAME" && sha256sum "$NAME.tar.gz" >"$NAME.tar.gz.sha256")
 cat "$DIST/$NAME.tar.gz.sha256"
