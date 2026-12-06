@@ -42,7 +42,7 @@ playback logs one line at start, one at the first rewrite and a summary at stop 
 
 | | |
 |---|---|
-| Tested | LG OLED65G6PSA, webOS 11.2.0 (firmware 43.21.98), Homebrew Channel root, Matroska direct play |
+| Tested | LG OLED65G6PSA, webOS 11.2.0 (firmware 43.21.98), Homebrew Channel root, Matroska direct play from Litefin: the bands are gone and Dolby Vision stays on |
 | Requires | root; 32-bit ARM userland (soft-float ABI); glibc ≥ 2.34, GLib ≥ 2.56, GStreamer ≥ 1.18 |
 | Covers | HEVC from the Matroska demuxer (`stream-format` hvc1/hev1, `alignment` au) |
 | Not covered | HLS/MPEG-TS playback (byte-stream HEVC), other L5 errors, dual-layer profile 7 enhancement layers |
